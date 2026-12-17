@@ -23,7 +23,7 @@ ENV NODE_ENV=production \
 # Off Vercel, with no Docker daemon or /dev/kvm, eve gives the agent's bash tools its just-bash
 # sandbox (an emulated shell), which upstream doesn't install because Vercel Sandbox covers it there.
 # upgrade: npm just-bash
-ARG JUST_BASH_VERSION=3.6.0
+ARG JUST_BASH_VERSION=3.6.4
 # Placeholders for the build only: prisma.config.ts and the env validation read them at import time.
 # Next inlines NEXT_PUBLIC_API_URL into the app at build time; railway-start.sh swaps this
 # placeholder for the API's private address when the app starts.
