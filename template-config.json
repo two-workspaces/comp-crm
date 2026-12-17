@@ -5,7 +5,7 @@
       "icon": "https://raw.githubusercontent.com/trycompai/crm/v1.16.0/apps/app/public/web-app-manifest-512x512.png",
       "name": "CRM",
       "source": {
-        "image": "ghcr.io/two-workspaces/comp-crm:6e9ed2c"
+        "image": "ghcr.io/two-workspaces/comp-crm:aa7688f"
       },
       "deploy": {
         "healthcheckPath": "/sign-in",
@@ -97,7 +97,7 @@
       "icon": "https://raw.githubusercontent.com/trycompai/crm/v1.16.0/apps/app/public/web-app-manifest-512x512.png",
       "name": "API",
       "source": {
-        "image": "ghcr.io/two-workspaces/comp-crm:6e9ed2c"
+        "image": "ghcr.io/two-workspaces/comp-crm:aa7688f"
       },
       "deploy": {
         "healthcheckPath": "/health",
@@ -200,7 +200,7 @@
       "icon": "https://raw.githubusercontent.com/trycompai/crm/v1.16.0/apps/app/public/web-app-manifest-512x512.png",
       "name": "Agent",
       "source": {
-        "image": "ghcr.io/two-workspaces/comp-crm:6e9ed2c"
+        "image": "ghcr.io/two-workspaces/comp-crm:aa7688f"
       },
       "deploy": {
         "restartPolicyType": "ON_FAILURE",
@@ -297,7 +297,7 @@
       "icon": "https://raw.githubusercontent.com/trycompai/crm/v1.16.0/apps/app/public/web-app-manifest-512x512.png",
       "name": "Cron",
       "source": {
-        "image": "ghcr.io/two-workspaces/comp-crm:6e9ed2c"
+        "image": "ghcr.io/two-workspaces/comp-crm:aa7688f"
       },
       "deploy": {
         "cronSchedule": "*/5 * * * *",
